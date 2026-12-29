@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Tyler
-- Currently a Student at CSULB studying CompSci
+- Just coding random tools
 
 <!---
 TylerM1105/TylerM1105 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
