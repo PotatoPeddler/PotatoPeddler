@@ -4,13 +4,16 @@
 
 <p align="center"><b>Evening. I code random tools.</b></p>
 
-| Today's stock | |
-|:--|:--|
-| **On the stall** | [StudyTime](https://github.com/PotatoPeddler/StudyTime), a random compilation of code and projects |
-| **Under the counter** | The good stuff. It's private, so you never saw it |
+<table align="center">
+  <tr><th colspan="2">Today's stock</th></tr>
+  <tr><td><b>On the stall</b></td><td><a href="https://github.com/PotatoPeddler/StudyTime">StudyTime</a>, a random compilation of code and projects</td></tr>
+  <tr><td><b>Under the counter</b></td><td>The good stuff. It's private, so you never saw it</td></tr>
+</table>
+
+<br>
+
+<p align="center"><sub>The crew. None of them saw anything.</sub></p>
 
 <p align="center">
   <img src="assets/crew.svg" width="100%" alt="Seven pixel art potatoes in hats and coats, all looking sideways.">
 </p>
-
-<p align="center"><sub>The crew. None of them saw anything.</sub></p>
